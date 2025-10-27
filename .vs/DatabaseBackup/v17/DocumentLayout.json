@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\WebRepo\\DatabaseBackup\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\services\\backupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\services\\backupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\services\\backupresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\services\\backupresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|c:\\webrepo\\databasebackup\\databasebackup\\databasebackup.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{41BC8889-34FD-4B92-B4B1-C20F597BDDC4}|DatabaseBackup\\DatabaseBackup.csproj|solutionrelative:databasebackup\\databasebackup.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "DatabaseBackup\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "DatabaseBackup\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:50:53.271Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BackupService.cs",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Services\\BackupService.cs",
+              "RelativeDocumentMoniker": "DatabaseBackup\\Services\\BackupService.cs",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Services\\BackupService.cs",
+              "RelativeToolTip": "DatabaseBackup\\Services\\BackupService.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAswAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:54:50.191Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScheduleService.cs",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Services\\ScheduleService.cs",
+              "RelativeDocumentMoniker": "DatabaseBackup\\Services\\ScheduleService.cs",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Services\\ScheduleService.cs",
+              "RelativeToolTip": "DatabaseBackup\\Services\\ScheduleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T10:00:30.376Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Program.cs",
+              "RelativeDocumentMoniker": "DatabaseBackup\\Program.cs",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Program.cs",
+              "RelativeToolTip": "DatabaseBackup\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T06:00:42.912Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\appsettings.json",
+              "RelativeDocumentMoniker": "DatabaseBackup\\appsettings.json",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\appsettings.json",
+              "RelativeToolTip": "DatabaseBackup\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-12T06:02:14.711Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DatabaseBackup.csproj",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\DatabaseBackup.csproj",
+              "RelativeDocumentMoniker": "DatabaseBackup\\DatabaseBackup.csproj",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\DatabaseBackup.csproj",
+              "RelativeToolTip": "DatabaseBackup\\DatabaseBackup.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-12T07:34:46.631Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DatabaseBackup\\appsettings.Development.json",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\appsettings.Development.json",
+              "RelativeToolTip": "DatabaseBackup\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-12T11:52:33.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BackupResult.cs",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Services\\BackupResult.cs",
+              "RelativeDocumentMoniker": "DatabaseBackup\\Services\\BackupResult.cs",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\Services\\BackupResult.cs",
+              "RelativeToolTip": "DatabaseBackup\\Services\\BackupResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T06:08:19.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\.gitignore",
+              "RelativeDocumentMoniker": "DatabaseBackup\\.gitignore",
+              "ToolTip": "C:\\WebRepo\\DatabaseBackup\\DatabaseBackup\\.gitignore",
+              "RelativeToolTip": "DatabaseBackup\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-15T05:45:22.175Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
